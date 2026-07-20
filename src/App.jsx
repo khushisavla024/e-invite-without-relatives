@@ -423,7 +423,7 @@ function App() {
 						Tap to Enter
 					</p>
 				</Motion.div>
-				<audio ref={audioRef} src="/DinShagnaDaPhillauri.mp3" loop />
+				<audio ref={audioRef} src="/marry-you-by-bruno.mp3" loop />
 			</div>
 		);
 	}
@@ -432,7 +432,7 @@ function App() {
 	return (
 		<div className="w-full font-serif text-gray-800 relative bg-transparent">
 			<LiveBackground />
-			<audio ref={audioRef} src="/DinShagnaDaPhillauri.mp3" loop autoPlay />
+			<audio ref={audioRef} src="/marry-you-by-bruno.mp3" loop autoPlay />
 
 			{/* Floating Controls */}
 			<div className="fixed z-50 top-6 left-4 right-4 flex justify-between items-center pointer-events-none">
