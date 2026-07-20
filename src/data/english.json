@@ -1,0 +1,121 @@
+{
+	"invitation_details": {
+		"invitation_type": "Wedding Invitation",
+		"language": "English",
+		"spiritual_invocations": [
+			"Love is patient, love is kind.",
+			"Two lives, two hearts, joined together in friendship.",
+			"Forever in love, united in faith."
+		],
+		"inspirational_quote": "Once in a while, right in the middle of an ordinary life, love gives us a fairytale."
+	},
+	"couple": {
+		"bride": {
+			"name": "Emily",
+			"family_details": {
+				"parents": "Mrs. Sarah and Mr. Robert Bennett",
+				"paternal_grandmother": "Late Mrs. Eleanor Bennett",
+				"native_village": "Hometown Bristol"
+			}
+		},
+		"groom": {
+			"name": "Oliver",
+			"family_details": {
+				"parents": "Mrs. Jennifer and Mr. David Harrison",
+				"paternal_grandparents": "Late Mrs. Margaret and Mr. Arthur Harrison",
+				"native_village": "Hometown Oxford"
+			}
+		}
+	},
+	"event_details": {
+		"date": "Saturday, 12.09.2026",
+		"hindu_calendar_date": "Autumn Season, September 2026",
+		"schedule": [
+			{
+				"event": "Welcome Drinks & Guest Arrival",
+				"time": "3:30 PM"
+			},
+			{
+				"event": "Wedding Ceremony",
+				"time": "4:30 PM"
+			},
+			{
+				"event": "Gala Dinner & Reception",
+				"time": "6:00 PM to 11:00 PM",
+				"notes": "Vegetarian and Vegan options available upon request."
+			}
+		],
+		"venue": {
+			"name": "The Grand Garden Estate",
+			"address": "45 Meadow Lane, Sunset Valley, London - W1D 4AG"
+		}
+	},
+	"family_and_well_wishers": {
+		"maternal_relations_mameru": {
+			"village": "Hometown Cambridge",
+			"grandparents": "Maternal Grandparents Late Mrs. Clara and Late Mr. William Jenkins",
+			"uncles_and_aunts": [
+				"Mrs. Elizabeth and Mr. Thomas Jenkins",
+				"Mrs. Victoria and Mr. James Jenkins",
+				"Mrs. Charlotte and Mr. Charles Jenkins"
+			],
+			"siblings_cousins": [
+				"Mrs. Chloe Smith",
+				"Ms. Grace Jenkins",
+				"Ms. Lily Jenkins",
+				"Ms. Sophie Jenkins",
+				"Master Henry Jenkins",
+				"Master Leo Jenkins"
+			]
+		},
+		"darshanabhilashi_section": {
+			"title": "Awaiting Your Presence",
+			"members": [
+				{
+					"male": "Mr. Robert Bennett",
+					"female": "Mrs. Sarah Bennett"
+				},
+				{
+					"male": "Mr. Michael Miller",
+					"female": "Mrs. Laura Miller"
+				},
+				{
+					"male": "Mr. Daniel Taylor",
+					"female": "Mrs. Amanda Taylor"
+				},
+				{
+					"male": "Mr. Christopher Anderson",
+					"female": "Mrs. Jessica Anderson"
+				},
+				{
+					"male": "Mr. Matthew Wilson",
+					"female": "Mrs. Hannah Wilson"
+				},
+				{
+					"male": "Mr. Andrew Thomas",
+					"female": "Mrs. Megan Thomas"
+				}
+			]
+		},
+		"snehaadhin_well_wishers": [
+			"Ms. Rebecca Bennett",
+			"Ms. Mia Bennett",
+			"Master Lucas Bennett",
+			"Master Ethan Taylor",
+			"Ms. Ava Miller",
+			"Master Jack Miller"
+		],
+		"divine_blessings_divya_ashish": [
+			"Late Mary Bennett",
+			"Late George Bennett",
+			"Late Rose Jenkins",
+			"Late Edward Jenkins",
+			"Late Florence Miller",
+			"Late Samuel Miller"
+		]
+	},
+	"contact_information": {
+		"residence": "12 Kensington Park Road, Notting Hill, London - W11 3BU",
+		"phone": "447700900123"
+	}
+}
